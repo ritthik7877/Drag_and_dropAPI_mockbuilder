@@ -1,0 +1,40 @@
+%% System architecture — API Mock Builder
+%% Rendered by GitHub and any Mermaid-compatible viewer.
+flowchart TB
+  subgraph Client["Browser tab — same origin"]
+    subgraph React["React 19 UI"]
+      Shell["App shell"]
+      Form["EndpointForm"]
+      List["EndpointList"]
+      Palette["Palette"]
+      Canvas["Canvas + FieldNode"]
+      Preview["JsonPreview"]
+      Tester["TesterPanel"]
+      Export["ExportMenu"]
+    end
+
+    Store["Zustand store<br/>mockStore.ts"]
+    Gen["generateJson.ts"]
+    Bridge["swBridge.ts"]
+    DB["db.ts"]
+    IDB[("IndexedDB<br/>api-mock-builder")]
+    LS[("localStorage<br/>amb-theme")]
+
+    Shell --> Form & List & Palette & Canvas & Preview & Tester & Export
+    Form & List & Canvas & Export --> Store
+    Preview & Bridge --> Gen
+    Store --> DB --> IDB
+    Shell --> LS
+    Store --> Bridge
+  end
+
+  subgraph Worker["Service Worker — public/sw.js"]
+    Registry["Endpoint registry"]
+    Match["matchPath + matchScore"]
+    Respond["interpolate + Response"]
+  end
+
+  Bridge -- "SYNC_ENDPOINTS" --> Registry
+  Tester -- "fetch(path)" --> Match
+  Match --> Respond --> Tester
+  Match -. "no match" .-> Network[("Network")]

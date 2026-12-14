@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="API Mock Builder social preview">
+  <defs>
+    <linearGradient id="obg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050b16"/>
+      <stop offset=".55" stop-color="#071325"/>
+      <stop offset="1" stop-color="#0b1028"/>
+    </linearGradient>
+    <radialGradient id="oglow" cx="0" cy="0" r="1" gradientTransform="translate(600 250) rotate(90) scale(420)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".22"/>
+      <stop offset=".55" stop-color="#6366f1" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="otitle" x1="240" y1="300" x2="960" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="oicon" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="oglowf" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="ogrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#1b3a5e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ogridfade" x1="0" y1="0" x2="0" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".04"/>
+    </linearGradient>
+    <mask id="ogridmask"><rect width="1200" height="630" fill="url(#ogridfade)"/></mask>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#obg)"/>
+  <rect width="1200" height="630" fill="url(#ogrid)" mask="url(#ogridmask)" opacity=".45"/>
+  <rect width="1200" height="630" fill="url(#oglow)"/>
+
+  <g fill="none" stroke="#38bdf8" stroke-opacity=".16">
+    <circle cx="600" cy="300" r="290"/>
+    <circle cx="600" cy="300" r="360" stroke-dasharray="3 12"/>
+    <circle cx="600" cy="300" r="430" stroke="#a78bfa" stroke-opacity=".1" stroke-dasharray="2 14"/>
+  </g>
+
+  <!-- faint response card -->
+  <g transform="rotate(-4 600 330)" opacity=".16">
+    <rect x="330" y="240" width="540" height="220" rx="18" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+    <path d="M330 282H870" stroke="#38bdf8"/>
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#67e8f9">
+      <text x="360" y="320">"endpoint"</text><text x="520" y="320" fill="#93a9c4">:</text><text x="535" y="320" fill="#86efac">"/api/users"</text>
+      <text x="360" y="350">"method"</text><text x="508" y="350" fill="#93a9c4">:</text><text x="523" y="350" fill="#86efac">"GET"</text>
+      <text x="360" y="380">"status"</text><text x="502" y="380" fill="#93a9c4">:</text><text x="517" y="380" fill="#c4b5fd">200</text>
+    </g>
+  </g>
+
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(568 64)">
+      <rect width="64" height="64" rx="16" fill="#0b1a2e" stroke="#38bdf8" stroke-opacity=".35"/>
+      <path d="M17 45V21l15 17 15-17v24" fill="none" stroke="url(#oicon)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#oglowf)"/>
+      <circle cx="17" cy="21" r="3.4" fill="#67e8f9"/>
+      <circle cx="47" cy="21" r="3.4" fill="#a78bfa"/>
+      <circle cx="32" cy="38" r="3.4" fill="#22d3ee"/>
+    </g>
+
+    <text x="600" y="182" font-size="13" letter-spacing="5" font-weight="700" fill="#7dd3fc">VISUAL API DEVELOPMENT STUDIO</text>
+
+    <text x="600" y="290" font-size="72" font-weight="800" letter-spacing="-2.4" fill="#f8fafc">DESIGN MOCK APIs</text>
+    <text x="600" y="372" font-size="72" font-weight="800" letter-spacing="-2.4" fill="url(#otitle)" filter="url(#oglowf)">VISUALLY.</text>
+
+    <text x="600" y="424" font-size="19" fill="#9fb3cc">Drag JSON fields · Faker-powered responses · Service Worker interception</text>
+    <text x="600" y="452" font-size="19" fill="#9fb3cc">Live request testing · OpenAPI &amp; Express export</text>
+
+    <g font-size="12" font-weight="700" letter-spacing=".4">
+      <rect x="352" y="484" width="99" height="32" rx="16" fill="#0b1c33" stroke="#24507d"/>
+      <text x="401" y="505" fill="#7dd3fc">React 19</text>
+      <rect x="461" y="484" width="104" height="32" rx="16" fill="#0b1c33" stroke="#24507d"/>
+      <text x="513" y="505" fill="#a5b4fc">TypeScript</text>
+      <rect x="575" y="484" width="92" height="32" rx="16" fill="#0b1c33" stroke="#24507d"/>
+      <text x="621" y="505" fill="#67e8f9">dnd-kit</text>
+      <rect x="677" y="484" width="171" height="32" rx="16" fill="#0b1c33" stroke="#24507d"/>
+      <text x="762" y="505" fill="#c4b5fd">Service Worker</text>
+    </g>
+
+    <text x="600" y="574" font-size="11" letter-spacing="2.4" fill="#3b5677">GITHUB.COM/RITTHIK7877 · MIT LICENSE · 2026</text>
+  </g>
+</svg>

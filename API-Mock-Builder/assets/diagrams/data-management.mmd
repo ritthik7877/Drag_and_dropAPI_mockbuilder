@@ -1,0 +1,18 @@
+%% Data management — API Mock Builder
+flowchart LR
+  Action["Store action"] --> Snapshot["endpoints array"]
+  Snapshot --> Save["saveEndpoints()"]
+  Save --> Tx["IndexedDB transaction"]
+  Tx --> Clear["clear()"]
+  Clear --> Put["put(endpoint + _order)"]
+  Put --> Commit["commit"]
+
+  Load["hydrate()"] --> Read["loadEndpoints()"]
+  Read --> GetAll["getAll()"]
+  GetAll --> Sort["sort by _order"]
+  Sort --> Strip["strip _order"]
+  Strip --> Store["Zustand state"]
+
+  Store --> Gen["generateJson(enabled)"]
+  Gen --> Sync["postMessage(SYNC_ENDPOINTS)"]
+  Sync --> Worker["Service Worker registry"]

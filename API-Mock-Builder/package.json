@@ -1,0 +1,77 @@
+{
+  "name": "api-mock-builder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Frontend-only visual API mock builder with drag-and-drop JSON design, Service Worker interception, and OpenAPI / Express export.",
+  "author": {
+    "name": "Ritthik R B",
+    "url": "https://github.com/ritthik7877"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ritthik7877/Drag_and_dropAPI_mockbuilder/tree/main/API-Mock-Builder#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ritthik7877/Drag_and_dropAPI_mockbuilder.git",
+    "directory": "API-Mock-Builder"
+  },
+  "bugs": {
+    "url": "https://github.com/ritthik7877/Drag_and_dropAPI_mockbuilder/issues"
+  },
+  "keywords": [
+    "api-mock",
+    "mock-server",
+    "drag-and-drop",
+    "json-generator",
+    "faker",
+    "service-worker",
+    "openapi",
+    "express",
+    "react",
+    "typescript",
+    "zustand",
+    "dnd-kit"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:sw": "vitest run tests/service-worker",
+    "verify": "node scripts/verify-project.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@faker-js/faker": "^10.6.0",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.94.0",
+    "puppeteer-core": "^26.1.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

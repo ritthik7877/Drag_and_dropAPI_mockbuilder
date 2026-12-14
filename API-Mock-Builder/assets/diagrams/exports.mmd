@@ -1,0 +1,9 @@
+%% Exports — API Mock Builder
+flowchart TD
+  Workspace["Workspace endpoints"] --> JSON["mock-api.json<br/>backup / import"]
+  Workspace --> OpenAPI["openapi.yaml<br/>OpenAPI 3.0.3"]
+  Workspace --> Express["server.js<br/>Express replica"]
+  JSON --> Import["Validated import<br/>replace workspace"]
+  OpenAPI --> Tools["Prism · Redoc · generators"]
+  Express --> Node["node server.js<br/>localhost:3000"]
+  Import --> Workspace

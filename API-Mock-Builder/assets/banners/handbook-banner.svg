@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="API Mock Builder technical handbook banner">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050b16"/>
+      <stop offset=".6" stop-color="#081427"/>
+      <stop offset="1" stop-color="#0c1029"/>
+    </linearGradient>
+    <radialGradient id="hglow" cx="0" cy="0" r="1" gradientTransform="translate(1270 210) rotate(90) scale(290)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hgrad" x1="80" y1="180" x2="640" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="hhex" x1="1150" y1="80" x2="1420" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="hglowfilter" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="hgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b3a5e" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="hgridfade" x1="0" y1="0" x2="0" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".05"/>
+    </linearGradient>
+    <mask id="hgridmask"><rect width="1600" height="420" fill="url(#hgridfade)"/></mask>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#hbg)"/>
+  <rect width="1600" height="420" fill="url(#hgrid)" mask="url(#hgridmask)" opacity=".5"/>
+  <rect width="1600" height="420" fill="url(#hglow)"/>
+
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
+    <g transform="translate(88 58)">
+      <rect width="246" height="32" rx="16" fill="#0b1c33" stroke="#38bdf8" stroke-opacity=".45"/>
+      <circle cx="17" cy="16" r="3.4" fill="#22d3ee"/>
+      <text x="30" y="20.5" font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#7dd3fc">TECHNICAL HANDBOOK</text>
+    </g>
+
+    <text x="86" y="176" font-size="62" font-weight="800" letter-spacing="-2" fill="#f8fafc">Inside the Mock Engine</text>
+    <text x="88" y="214" font-size="17.5" fill="#9fb3cc">Architecture, drag-and-drop internals, JSON generation,</text>
+    <text x="88" y="240" font-size="17.5" fill="#9fb3cc">Service Worker interception, persistence, and deployment.</text>
+
+    <g font-size="10.5" font-weight="700" letter-spacing=".3">
+      <rect x="88" y="272" width="78" height="28" rx="14" fill="#0b1c33" stroke="#24507d"/>
+      <text x="106" y="290" fill="#7dd3fc">React 19</text>
+      <rect x="176" y="272" width="82" height="28" rx="14" fill="#0b1c33" stroke="#24507d"/>
+      <text x="193" y="290" fill="#a5b4fc">Zustand</text>
+      <rect x="268" y="272" width="96" height="28" rx="14" fill="#0b1c33" stroke="#24507d"/>
+      <text x="285" y="290" fill="#67e8f9">IndexedDB</text>
+      <rect x="374" y="272" width="126" height="28" rx="14" fill="#0b1c33" stroke="#24507d"/>
+      <text x="391" y="290" fill="#c4b5fd">Service Worker</text>
+    </g>
+
+    <text x="88" y="352" font-size="12" letter-spacing="1.6" fill="#3b5677">FRONTEND-ONLY · NO BACKEND REQUIRED · MIT LICENSED</text>
+
+    <!-- technical constellation -->
+    <g>
+      <circle cx="1270" cy="210" r="168" fill="none" stroke="#38bdf8" stroke-opacity=".2" stroke-dasharray="3 10"/>
+      <circle cx="1270" cy="210" r="128" fill="none" stroke="#a78bfa" stroke-opacity=".22" stroke-dasharray="2 8"/>
+      <circle cx="1270" cy="210" r="96" fill="#0a1426" fill-opacity=".7" stroke="url(#hhex)" stroke-width="1.6"/>
+
+      <g stroke="#38bdf8" stroke-opacity=".34" stroke-width="1.3">
+        <path d="M1270 114V70M1270 306V350M1174 210H1114M1366 210H1426M1204 144L1160 108M1336 276L1380 312"/>
+      </g>
+
+      <text x="1270" y="234" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="62" font-weight="700" fill="url(#hgrad)" filter="url(#hglowfilter)">{ }</text>
+      <text x="1270" y="264" text-anchor="middle" font-size="9" letter-spacing="2.4" fill="#64748b">MOCK ENGINE</text>
+
+      <g>
+        <circle cx="1270" cy="70" r="24" fill="#071426" stroke="#38bdf8" stroke-opacity=".6"/>
+        <text x="1270" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#67e8f9">SW</text>
+        <circle cx="1114" cy="210" r="24" fill="#071426" stroke="#a78bfa" stroke-opacity=".6"/>
+        <text x="1114" y="215" text-anchor="middle" font-size="11" font-weight="800" fill="#c4b5fd">DnD</text>
+        <circle cx="1426" cy="210" r="24" fill="#071426" stroke="#38bdf8" stroke-opacity=".6"/>
+        <text x="1426" y="215" text-anchor="middle" font-size="11" font-weight="800" fill="#67e8f9">DB</text>
+        <circle cx="1160" cy="108" r="22" fill="#071426" stroke="#a78bfa" stroke-opacity=".5"/>
+        <text x="1160" y="113" text-anchor="middle" font-size="10" font-weight="800" fill="#c4b5fd">R</text>
+        <circle cx="1380" cy="312" r="22" fill="#071426" stroke="#38bdf8" stroke-opacity=".5"/>
+        <text x="1380" y="317" text-anchor="middle" font-size="10" font-weight="800" fill="#67e8f9">F</text>
+      </g>
+
+      <g font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#64748b">
+        <text x="1300" y="386">navigator.serviceWorker.ready</text>
+        <text x="1114" y="382">indexedDB → endpoints</text>
+      </g>
+    </g>
+
+    <text x="1512" y="398" text-anchor="end" font-size="10" letter-spacing="2.2" fill="#3b5677">API MOCK BUILDER · v1.0</text>
+  </g>
+</svg>

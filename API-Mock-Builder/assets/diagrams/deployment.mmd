@@ -1,0 +1,9 @@
+%% Deployment — API Mock Builder
+flowchart LR
+  Repo["GitHub repository<br/>README.md + API-Mock-Builder/"] --> CI["CI: install · lint · test · build"]
+  CI --> Dist["dist/<br/>index.html · assets/ · sw.js · manifest"]
+  Dist --> Host["Static host<br/>Pages · Netlify · Vercel · Cloudflare"]
+  Host --> Browser["Browser"]
+  Browser --> SW["Service Worker<br/>scope = app base"]
+  SW --> Mock["Mock responses"]
+  Browser --> IDB[("IndexedDB")]

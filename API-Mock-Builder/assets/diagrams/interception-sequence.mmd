@@ -1,0 +1,21 @@
+%% Request interception — API Mock Builder
+sequenceDiagram
+  autonumber
+  participant App as Application code
+  participant SW as Service Worker
+  participant Reg as Endpoint registry
+  participant Net as Network
+
+  App->>SW: fetch('/api/users/42')
+  SW->>SW: new URL(request.url)
+  SW->>SW: origin === self.location.origin?
+  SW->>Reg: scan enabled endpoints
+  Reg-->>SW: candidates with params + score
+  alt best candidate found
+    SW->>SW: await delay
+    SW->>SW: interpolate(responseBody, params)
+    SW-->>App: 200 application/json
+  else no match
+    SW->>Net: original request
+    Net-->>App: network response
+  end

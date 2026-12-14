@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="API Mock Builder logo">
+  <defs>
+    <linearGradient id="amb-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1a2e"/>
+      <stop offset="1" stop-color="#151a3d"/>
+    </linearGradient>
+    <linearGradient id="amb-accent" x1="18" y1="22" x2="46" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".55" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="amb-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#amb-bg)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#38bdf8" stroke-opacity=".35"/>
+  <path d="M17 45V21l15 17 15-17v24" fill="none" stroke="url(#amb-accent)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#amb-glow)"/>
+  <circle cx="17" cy="21" r="3.4" fill="#67e8f9"/>
+  <circle cx="47" cy="21" r="3.4" fill="#a78bfa"/>
+  <circle cx="32" cy="38" r="3.4" fill="#22d3ee"/>
+  <path d="M10 52h44" stroke="#38bdf8" stroke-opacity=".22" stroke-width="1"/>
+</svg>

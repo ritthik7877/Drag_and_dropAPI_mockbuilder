@@ -1,0 +1,15 @@
+%% Drag-and-drop flow — API Mock Builder
+flowchart TD
+  Start["onDragEnd(event)"] --> HasType{"active.data.type?"}
+  HasType -- "yes (palette)" --> Over{"event.over?"}
+  Over -- "canvas-drop" --> Root["addField(type) at root"]
+  Over -- "container id" --> Child["addField(type, parentId)"]
+  Over -- "none" --> Noop["no-op"]
+  HasType -- "no (existing field)" --> Same{"active.id === over.id?"}
+  Same -- yes --> Noop
+  Same -- no --> Detach["detachField(activeId)"]
+  Detach --> Insert["insertBefore(overId, detached)"]
+  Insert --> Found{"target found?"}
+  Found -- yes --> Save["updateEndpoint(new tree)"]
+  Found -- no --> Append["append at root"]
+  Append --> Save
